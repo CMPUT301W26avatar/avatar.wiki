@@ -13,3 +13,7 @@ This is the official Wiki for the CMPUT 301 Project made by Team 38 aka team ava
 | Phil Jiang | phil2 |
 | Ken Tabanay | tabanay |
 
+## Project Development
+* [CRC-Cards (Object-Oriented Analysis)](https://github.com/CMPUT301W26/avatar/wiki/CRC-Cards)
+* [Product Backlog](https://github.com/CMPUT301W26/agile-avatar/wiki/ProductBacklog)
+
