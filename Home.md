@@ -17,3 +17,6 @@ This is the official Wiki for the CMPUT 301 Project made by Team 38 aka team ava
 * [CRC-Cards (Object-Oriented Analysis)](https://github.com/CMPUT301W26avatar/avatar/wiki/CRC-Cards)
 * [Product Backlog](https://github.com/CMPUT301W26avatar/avatar/wiki/Product-Backlog)
 
+## Initial Phase
+* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F23T29/agile-beast/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+
